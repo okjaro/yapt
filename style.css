@@ -1,0 +1,131 @@
+:root {
+    --card: #171720;
+    --text: #eaeaf0;
+    --muted: #a0a0b0;
+    --accent: #7c7cff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('./background.png') center center;
+    color: var(--text);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+
+    img {
+        display: block;
+        margin: 0 auto 1rem;
+        max-width: 100%;
+    }
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.question {
+    background: var(--card);
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    cursor: pointer;
+    transition: background 0.15s ease;
+
+    * {
+        cursor: pointer;
+    }
+}
+
+.question:hover {
+    background: #1e1e2b;
+}
+
+.question input {
+    margin-top: 0.25rem;
+    transform: scale(1.5) translateY(1px);
+    accent-color: var(--accent);
+    pointer-events: none;
+}
+
+.question-number {
+    font-weight: 600;
+    color: var(--muted);
+    width: 1.5rem;
+    text-align: right;
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 2rem;
+    transition: all 0.15s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+    transition: all 0.15s ease;
+}
+
+#score {
+    text-align: center;
+    background-color: var(--card);
+    width: fit-content;
+    padding: 24px;
+    border-radius: 12px;
+    width: clamp(40%, 500px, 90%);
+
+    #score-value {
+        font-size: 3rem;
+        font-weight: 700;
+        margin: 1rem 0;
+    }
+
+    #score-label {
+        font-size: 1.5rem;
+        color: var(--muted);
+        margin-bottom: 2rem;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 1rem;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+}
