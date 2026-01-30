@@ -30,7 +30,7 @@ fetch('questions.txt')
 window.calculateScore = function () {
     const checkboxes = document.querySelectorAll('input[type="checkbox"]');
     let checks = Array.from(checkboxes).filter(cb => cb.checked).length;
-    window.location.href = `${window.location.pathname}/yapt/?score=${checks}`;
+    window.location.href = `${window.location.pathname}?score=${checks}`;
 };
 
 function handleScoreFromURL() {
@@ -43,3 +43,4 @@ function handleScoreFromURL() {
     document.getElementById('score-value').textContent = `${Math.round(((totalQuestions - Number(checks)) / totalQuestions) * 100)}%`;
 
 }
+
